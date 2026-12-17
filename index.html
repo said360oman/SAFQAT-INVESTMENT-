@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صفقات للإستثمار | Safqat Investment</title>
-<meta name="claude:search" content="A bilingual Arabic and English company website for an Omani investment and brokerage firm in Muscat. Visitors read about real estate brokerage, commercial brokerage, import and export, trade representation and e-commerce, then send an enquiry by WhatsApp or email. Deep green and gold design featuring the company’s gold emblem on a green velvet backdrop. A corporate landing page or business website.">
+<meta name="claude:search" content="A bilingual Arabic and English company website for an Omani investment and brokerage firm in Muscat. Visitors read about real estate brokerage, commercial brokerage, import and export, trade representation and e-commerce, then send an enquiry through a contact form. Deep green and gold design featuring the company’s gold emblem on a green velvet backdrop. A corporate landing page or business website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Marcellus&display=swap" rel="stylesheet">
 <style>
@@ -234,13 +234,14 @@ footer p{margin:0}
     <label for="nm"><span lang="ar">الاسم</span><span lang="en">Name</span><input id="nm" name="nm" autocomplete="name" required></label>
     <label for="ph"><span lang="ar">الهاتف</span><span lang="en">Phone</span><input id="ph" name="ph" type="tel" autocomplete="tel" dir="ltr"></label>
    </div>
+   <label for="em"><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span><input id="em" name="em" type="email" autocomplete="email" dir="ltr"></label>
+   <input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off" style="display:none">
    <label for="tp"><span lang="ar">نوع الطلب</span><span lang="en">Enquiry type</span>
     <select id="tp" name="tp"></select>
    </label>
    <label for="msg"><span lang="ar">التفاصيل</span><span lang="en">Details</span><textarea id="msg" name="msg" required></textarea></label>
    <div class="acts">
-    <button class="btn green" type="submit"><span lang="ar">إرسال عبر واتساب</span><span lang="en">Send via WhatsApp</span></button>
-    <button class="btn ghost" type="button" id="cp"><span lang="ar">نسخ الرسالة</span><span lang="en">Copy message</span></button>
+    <button class="btn green" type="submit" id="send"><span lang="ar">إرسال الطلب</span><span lang="en">Send request</span></button>
    </div>
    <p id="note" aria-live="polite"></p>
   </form>
@@ -296,11 +297,22 @@ function compose(){
  return ar()?`الاسم: ${$('nm').value}\nالهاتف: ${$('ph').value}\nنوع الطلب: ${t.dataset.ar}\nالتفاصيل: ${$('msg').value}`:`Name: ${$('nm').value}\nPhone: ${$('ph').value}\nEnquiry: ${t.dataset.en}\nDetails: ${$('msg').value}`;
 }
 function ok(){if(!$('nm').value.trim()||!$('msg').value.trim()){note.textContent=ar()?'يرجى كتابة الاسم والتفاصيل.':'Please add your name and details.';return false}return true}
-f.addEventListener('submit',e=>{e.preventDefault();if(!ok())return;
- const a=document.createElement('a');a.href='https://wa.me/96894443939?text='+encodeURIComponent(compose());a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
- note.textContent=ar()?'يُفتح واتساب برسالتك جاهزة. إن لم يُفتح، انسخ الرسالة وأرسلها إلى +968 9444 3939.':'WhatsApp opens with your message ready. If it doesn\u2019t, copy the message and send it to +968 9444 3939.';
+// Web3Forms access key (public by design; the email address stays on Web3Forms' side)
+const KEY='';
+const send=$('send');
+f.addEventListener('submit',async e=>{e.preventDefault();if(!ok())return;
+ if($('botcheck').checked)return;
+ if(!KEY){note.textContent=ar()?'النموذج غير مفعّل بعد. يرجى التواصل عبر الهاتف +968 9444 3939 أو البريد safqatinvestment@gmail.com.':'The form is not active yet. Please call +968 9444 3939 or email safqatinvestment@gmail.com.';return}
+ const t=tp.options[tp.selectedIndex];
+ send.disabled=true;note.textContent=ar()?'جارٍ الإرسال…':'Sending…';
+ try{
+  const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'طلب جديد من موقع صفقات للإستثمار — '+t.dataset.ar,from_name:'Safqat Investment website',name:$('nm').value,email:$('em').value,phone:$('ph').value,enquiry:t.dataset.ar+' / '+t.dataset.en,message:$('msg').value,language:root.lang})});
+  const j=await res.json();
+  if(!j.success)throw new Error(j.message);
+  f.reset();note.textContent=ar()?'شكراً لك، وصلنا طلبك وسنتواصل معك قريباً.':'Thank you, we have received your request and will be in touch soon.';
+ }catch(err){note.textContent=ar()?'تعذّر الإرسال. يرجى المحاولة لاحقاً أو التواصل عبر +968 9444 3939.':'Sending failed. Please try again later or call +968 9444 3939.'}
+ finally{send.disabled=false}
 });
-$('cp').addEventListener('click',async()=>{if(!ok())return;try{await navigator.clipboard.writeText(compose());note.textContent=ar()?'نُسخت الرسالة. أرسلها إلى safqatinvestment@gmail.com أو عبر واتساب.':'Message copied. Send it to safqatinvestment@gmail.com or via WhatsApp.'}catch(e){note.textContent=ar()?'تعذّر النسخ، يرجى نسخ النص يدوياً.':'Copy failed, please copy the text manually.'}});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
