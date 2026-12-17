@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صفقات للإستثمار | Safqat Investment</title>
+<meta name="claude:search" content="A bilingual Arabic and English company website for an Omani investment and brokerage firm in Muscat. Visitors read about real estate brokerage, commercial brokerage, import and export, trade representation and e-commerce, then send an enquiry by WhatsApp or email. Deep green and gold design featuring the company’s gold emblem on a green velvet backdrop. A corporate landing page or business website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#0d3b2c;--g2:#155440;--gold:#c9a24a;--gold2:#e6c878;--bg:light-dark(#ffffff,#0a1d16);--soft:light-dark(#f2f5f1,#10291f);--ink:light-dark(#14201b,#eef2ee);--mut:light-dark(#4d5b54,#a9b8b0);--line:light-dark(#dfe6e1,#1f3d31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html[lang=ar] [lang=en],html[lang=en] [lang=ar]{display:none!important}
+html[lang=en] body{line-height:1.6}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px);color:var(--g)}
+:root:not([data-theme=light]) h2{color:light-dark(var(--g),var(--gold2))}
+h3{font-size:20px}
+p{margin:0 0 1em}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{font-size:19px;color:var(--mut);max-width:62ch}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:999px;min-height:48px;padding:10px 24px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.gold{background:var(--gold);color:#13251d}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:var(--g);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.mark{width:auto;height:44px;flex:none}
+.brand b{display:block;font-size:18px;line-height:1.1}
+.brand small{display:block;font:13px Marcellus,serif;letter-spacing:.08em;color:var(--gold2)}
+.links{display:flex;gap:22px}
+.links a{text-decoration:none;font-weight:500;opacity:.9}
+.links a:hover{color:var(--gold2)}
+#lang{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1.5px var(--gold);min-height:44px;padding:6px 16px}
+@media(max-width:860px){.links{display:none}}
+
+/* hero */
+.hero{padding-bottom:clamp(48px,6vw,88px)!important;background:radial-gradient(120% 90% at 70% 30%,#14533e,#0b3125 60%,#082519);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero p{color:#d7e4dc;font-size:19px;max-width:48ch}
+.tag{color:var(--gold2);font-weight:700;margin-bottom:14px;display:block}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.art{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px #c9a24a66,0 30px 60px -20px #000a}
+.art img{display:block;width:100%;height:auto}
+.flogo{width:min(320px,80vw);height:auto}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.facts div{border-inline-start:2px solid var(--gold);padding-inline-start:12px}
+.facts b{display:block;font-size:clamp(20px,2.2vw,26px);color:var(--gold2);line-height:1.1}
+.facts span{font-size:14px;color:#c4d4ca}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.vm{display:grid;gap:16px}
+.vm div{background:var(--soft);border-radius:16px;padding:22px 24px}
+.vm h3{color:var(--gold)}
+.vm p{margin:0}
+
+/* services */
+.svc{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:32px}
+.card{background:var(--bg);border-radius:14px;padding:24px 20px;border:1px solid var(--line)}
+.card svg{width:44px;height:44px;margin-bottom:12px}
+.card ul{margin:0;padding-inline-start:18px;color:var(--mut);font-size:16px}
+.card li{margin-bottom:4px}
+
+/* property + markets */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{background:var(--g);color:#fff;border-radius:999px;padding:8px 18px;font-weight:500}
+.mk{display:grid;gap:14px;margin-top:8px}
+.mk div{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px}
+.mk b{font-size:22px;color:var(--gold)}
+.mk span{grid-column:2;color:var(--mut)}
+
+/* process */
+.proc{background:var(--g);color:#fff}
+.proc h2{color:#fff!important}
+.proc .lead{color:#c4d4ca}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;margin-top:36px;counter-reset:s}
+.steps div{padding:22px 22px 22px 0;border-top:2px solid var(--gold)}
+html[lang=en] .steps div{padding:22px 22px 22px 0}
+html[lang=ar] .steps div{padding:22px 0 22px 22px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#13251d;font-weight:800;margin:-41px 0 14px}
+.steps h3{color:var(--gold2)}
+.steps p{color:#d7e4dc;font-size:16px;margin:0}
+
+/* values */
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;margin-top:28px}
+.vals div{border:1px solid var(--line);border-radius:14px;padding:18px;font-weight:700;display:flex;gap:10px;align-items:center}
+.vals div::before{content:"";width:10px;height:10px;transform:rotate(45deg);background:var(--gold);flex:none}
+
+/* contact */
+.contact{background:var(--soft)}
+form{display:grid;gap:14px;background:var(--bg);padding:clamp(20px,3vw,32px);border-radius:20px;border:1px solid var(--line)}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+form .acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn.green{background:var(--g2);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+#note{font-size:14px;color:var(--mut);min-height:1.4em;margin:0}
+.cinfo{display:grid;gap:18px;margin-top:20px}
+.cinfo div{display:grid;gap:2px}
+.cinfo small{color:var(--mut);font-size:14px}
+.cinfo b{font-size:19px;direction:ltr;unicode-bidi:isolate}
+html[lang=ar] .cinfo b{text-align:right}
+
+footer{background:#082519;color:#c4d4ca;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer .brand b{color:#fff}
+footer p{margin:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Safqat Investment">
+   <img class="mark" src="assets/emblem_2026-12-16.png" alt="" width="28" height="40">
+   <span><b>صفقات للإستثمار</b><small>SAFQAT INVESTMENT</small></span>
+  </a>
+  <div class="links">
+   <a href="#about"><span lang="ar">من نحن</span><span lang="en">About</span></a>
+   <a href="#services"><span lang="ar">خدماتنا</span><span lang="en">Services</span></a>
+   <a href="#how"><span lang="ar">آلية العمل</span><span lang="en">How we work</span></a>
+   <a href="#contact"><span lang="ar">تواصل معنا</span><span lang="en">Contact</span></a>
+  </div>
+  <button id="lang" type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+ </div>
+</nav>
+
+<header class="hero band" id="top">
+ <div class="wrap">
+  <div>
+   <span class="tag"><span lang="ar">استثمار • تجارة • فرص</span><span lang="en">Investment • Trade • Opportunities</span></span>
+   <h1><span lang="ar">نحوّل الفرص الواعدة إلى صفقات ناجحة</span><span lang="en">Turning promising opportunities into successful deals</span></h1>
+   <p lang="ar">شركة عمانية مقرها مسقط، تعمل في الوساطة العقارية والتجارية، والاستيراد والتصدير، والتمثيل التجاري، والتجارة الإلكترونية، وتربط سلطنة عمان بالأسواق الإقليمية والعالمية.</p>
+   <p lang="en">An Omani company based in Muscat, working in real estate and commercial brokerage, import and export, trade representation and e-commerce, connecting Oman with regional and global markets.</p>
+   <div class="cta">
+    <a class="btn gold" href="#contact"><span lang="ar">اعرض صفقتك علينا</span><span lang="en">Tell us about your deal</span></a>
+    <a class="btn line" href="#services"><span lang="ar">تعرّف على خدماتنا</span><span lang="en">Explore our services</span></a>
+   </div>
+   <div class="facts">
+    <div><b>2002</b><span lang="ar">بداية الخبرة في الوساطة العقارية</span><span lang="en">In real estate brokerage since</span></div>
+    <div><b><span lang="ar">قرابة 25 عاماً</span><span lang="en">~25 years</span></b><span lang="ar">في المبيعات وقيادة الفرق</span><span lang="en">in sales and team leadership</span></div>
+    <div><b>5</b><span lang="ar">مجالات أعمال متكاملة</span><span lang="en">integrated business lines</span></div>
+   </div>
+  </div>
+  <figure class="art"><img src="assets/brand-poster_2026-12-16.webp" width="1600" height="1073" alt="شعار صفقات للإستثمار الذهبي على خلفية خضراء مخملية — Safqat Investment gold emblem on green velvet"></figure>
+ </div>
+</header>
+
+<section class="band" id="about">
+ <div class="wrap two">
+  <div>
+   <h2><span lang="ar">من نحن</span><span lang="en">Who we are</span></h2>
+   <p class="lead" lang="ar">صفقات للإستثمار شركة عمانية متعددة الأنشطة، مقرها مسقط، بنطاق أعمال محلي ودولي. نستقطب الفرص الاستثمارية والتجارية الواعدة، ونربط المستثمرين وأصحاب الأعمال، ونبني شراكات استراتيجية مستدامة.</p>
+   <p class="lead" lang="en">Safqat Investment is a multi-activity Omani company based in Muscat, working locally and internationally. We source promising investment and trade opportunities, connect investors with business owners, and build lasting strategic partnerships.</p>
+   <p lang="ar">تستند إدارة الشركة إلى خبرة في الوساطة العقارية منذ عام 2002، وتأسيس وإدارة شركات وساطة سابقة، وقرابة 25 عاماً في المبيعات وقيادة فرق المبيعات والتسويق في قطاعات التكنولوجيا والنفط والاتصالات، مع شبكة علاقات واسعة مع أصحاب الأعمال والشركات وملاك العقارات.</p>
+   <p lang="en">Our management brings experience in real estate brokerage since 2002, founding and running earlier brokerage firms, and close to 25 years in sales and in leading sales and marketing teams across technology, oil and telecoms, with a wide network of business owners, companies and property owners.</p>
+  </div>
+  <div class="vm">
+   <div><h3><span lang="ar">رؤيتنا</span><span lang="en">Our vision</span></h3><p lang="ar">أن نكون شركة عمانية رائدة وموثوقة في الاستثمار والوساطة والتجارة، وجسراً يربط الفرص بين سلطنة عمان والأسواق العالمية.</p><p lang="en">To be a leading, trusted Omani company in investment, brokerage and trade, and a bridge between opportunities in Oman and global markets.</p></div>
+   <div><h3><span lang="ar">رسالتنا</span><span lang="en">Our mission</span></h3><p lang="ar">تقديم حلول استثمارية وتجارية مبتكرة ومتكاملة، وبناء علاقات استراتيجية طويلة الأمد، وتحويل الفرص الواعدة إلى صفقات ناجحة تحقق النمو المستدام والقيمة المشتركة.</p><p lang="en">To deliver innovative, integrated investment and trade solutions, build long-term relationships, and turn promising opportunities into successful deals that create sustainable growth and shared value.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band svc" id="services">
+ <div class="wrap">
+  <h2><span lang="ar">خدماتنا</span><span lang="en">Our services</span></h2>
+  <p class="lead"><span lang="ar">خمسة مجالات أعمال تعمل معاً لخدمة المستثمرين والبائعين والمشترين والشركات.</span><span lang="en">Five business lines working together for investors, sellers, buyers and companies.</span></p>
+  <div class="grid" id="svcGrid"></div>
+ </div>
+</section>
+
+<section class="band" id="markets">
+ <div class="wrap two">
+  <div>
+   <h2><span lang="ar">العقارات التي نتعامل بها</span><span lang="en">Property we handle</span></h2>
+   <p class="lead"><span lang="ar">وساطة عقارية مرخّصة في البيع والشراء والتأجير وتسويق المشاريع.</span><span lang="en">Licensed real estate brokerage for sale, purchase, leasing and project marketing.</span></p>
+   <div class="chips" id="props"></div>
+  </div>
+  <div>
+   <h2><span lang="ar">أسواقنا</span><span lang="en">Our markets</span></h2>
+   <p class="lead"><span lang="ar">للاستيراد والتصدير والتمثيل التجاري.</span><span lang="en">For import, export and trade representation.</span></p>
+   <div class="mk" id="mk"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band proc" id="how">
+ <div class="wrap">
+  <h2><span lang="ar">كيف نعمل</span><span lang="en">How we work</span></h2>
+  <p class="lead"><span lang="ar">كل صفقة تمر بخطوات واضحة تحمي جميع الأطراف وتضمن الجدية والشفافية.</span><span lang="en">Every deal follows clear steps that protect all parties and ensure seriousness and transparency.</span></p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band" id="values">
+ <div class="wrap">
+  <h2><span lang="ar">قيمنا</span><span lang="en">Our values</span></h2>
+  <div class="vals" id="vals"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap two">
+  <div>
+   <h2><span lang="ar">تواصل معنا</span><span lang="en">Get in touch</span></h2>
+   <p class="lead"><span lang="ar">لديك عقار أو شركة للبيع، أو تبحث عن فرصة استثمارية أو مورد؟ أخبرنا بالتفاصيل وسنعود إليك.</span><span lang="en">Have a property or business to sell, or looking for an investment or a supplier? Share the details and we will get back to you.</span></p>
+   <div class="cinfo">
+    <div><small><span lang="ar">الهاتف وواتساب</span><span lang="en">Phone and WhatsApp</span></small><b>+968 9444 3939</b></div>
+    <div><small><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span></small><b>safqatinvestment@gmail.com</b></div>
+    <div><small><span lang="ar">العنوان</span><span lang="en">Address</span></small><span lang="ar">الموالح الجنوبية، مسقط، سلطنة عمان — ص.ب 115، الرمز البريدي 211</span><span lang="en">Al Mawaleh South, Muscat, Sultanate of Oman — P.O. Box 115, P.C. 211</span></div>
+   </div>
+  </div>
+  <form id="f" novalidate>
+   <div class="row">
+    <label for="nm"><span lang="ar">الاسم</span><span lang="en">Name</span><input id="nm" name="nm" autocomplete="name" required></label>
+    <label for="ph"><span lang="ar">الهاتف</span><span lang="en">Phone</span><input id="ph" name="ph" type="tel" autocomplete="tel" dir="ltr"></label>
+   </div>
+   <label for="tp"><span lang="ar">نوع الطلب</span><span lang="en">Enquiry type</span>
+    <select id="tp" name="tp"></select>
+   </label>
+   <label for="msg"><span lang="ar">التفاصيل</span><span lang="en">Details</span><textarea id="msg" name="msg" required></textarea></label>
+   <div class="acts">
+    <button class="btn green" type="submit"><span lang="ar">إرسال عبر واتساب</span><span lang="en">Send via WhatsApp</span></button>
+    <button class="btn ghost" type="button" id="cp"><span lang="ar">نسخ الرسالة</span><span lang="en">Copy message</span></button>
+   </div>
+   <p id="note" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <img class="flogo" src="assets/logo-lockup_2026-12-16.webp" width="1000" height="468" alt="Safqat Investment">
+  <p><span lang="ar">السجل التجاري 1689729 · مسقط، سلطنة عمان</span><span lang="en">CR No. 1689729 · Muscat, Sultanate of Oman</span></p>
+  <p>© 2026 <span lang="ar">صفقات للإستثمار. جميع الحقوق محفوظة.</span><span lang="en">Safqat Investment. All rights reserved.</span></p>
+ </div>
+</footer>
+
+<script>
+{
+const svc=[
+ {i:'M6 40V20L22 8l16 12v20H6Zm10 0V28h12v12',ar:['الوساطة العقارية',['بيع وشراء وتأجير العقارات','تسويق المشاريع العقارية والاستثمارية','ربط المستثمرين بالملاك والمطورين']],en:['Real estate brokerage',['Buying, selling and leasing property','Marketing real estate and investment projects','Connecting investors with owners and developers']]},
+ {i:'M4 24h10l6-6 8 8 6-6h10M14 24l8 8M34 20l-8 8',ar:['الوساطة التجارية',['تسهيل الصفقات والمعاملات التجارية','الربط بين المشترين والبائعين والموردين','تطوير الشراكات محلياً ودولياً']],en:['Commercial brokerage',['Facilitating trade deals and transactions','Connecting buyers, sellers and suppliers','Building partnerships locally and abroad']]},
+ {i:'M4 30h36l-4 8H8Zm6-4V16h10v10m2 0V12h10v14',ar:['الاستيراد والتصدير',['استيراد وتصدير المنتجات والبضائع','علاقات مع المصنعين والموردين الدوليين','فتح أسواق جديدة للمنتجات']],en:['Import and export',['Importing and exporting goods','Relationships with international manufacturers','Opening new markets for products']]},
+ {i:'M22 6l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1Z',ar:['التمثيل التجاري',['تمثيل الشركات والعلامات التجارية','مساعدة الشركات على دخول أسواق جديدة','تطوير قنوات التوزيع']],en:['Trade representation',['Representing companies and brands','Helping companies enter new markets','Developing distribution channels']]},
+ {i:'M6 10h4l5 20h20l4-14H13M18 38a2 2 0 1 0 0-.1M32 38a2 2 0 1 0 0-.1',ar:['التجارة الإلكترونية',['البيع والتسويق عبر المنصات الإلكترونية','التجارة عبر المواقع ووسائل التواصل','تطوير قنوات البيع الرقمية']],en:['E-commerce',['Selling and marketing on online platforms','Trading via websites and social media','Building digital sales channels']]}
+];
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+document.getElementById('svcGrid').innerHTML=svc.map(s=>`<div class="card"><svg viewBox="0 0 44 44" fill="none" stroke="#c9a24a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="${s.i}"/></svg><h3><span lang="ar">${s.ar[0]}</span><span lang="en">${s.en[0]}</span></h3><ul lang="ar">${li(s.ar[1])}</ul><ul lang="en">${li(s.en[1])}</ul></div>`).join('');
+
+const props=[['سكني','Residential'],['تجاري','Commercial'],['أراضٍ','Land'],['أراضٍ صناعية','Industrial land'],['مبانٍ مدرّة للدخل','Income-generating buildings'],['أراضٍ سياحية','Tourism land'],['وجميع أنواع الأراضي','And all types of land']];
+document.getElementById('props').innerHTML=props.map(p=>`<span><span lang="ar">${p[0]}</span><span lang="en">${p[1]}</span></span>`).join('');
+
+const mk=[['الخليج','GCC','دول مجلس التعاون الخليجي','Gulf Cooperation Council countries'],['شرق أفريقيا','East Africa','تنزانيا ودول المنطقة','Tanzania and the region'],['آسيا','Asia','الصين والهند وتركيا','China, India and Turkey']];
+document.getElementById('mk').innerHTML=mk.map(m=>`<div><b><span lang="ar">${m[0]}</span><span lang="en">${m[1]}</span></b><span><span lang="ar">${m[2]}</span><span lang="en">${m[3]}</span></span></div>`).join('');
+
+const steps=[['السرية أولاً','Confidentiality first','نبدأ باتفاقية عدم إفصاح لحماية معلومات جميع الأطراف.','We start with an NDA that protects every party\u2019s information.'],['التحقق من الصفقة','Deal verification','نطلب المستندات الأساسية ونتحقق من الملكية وصلاحية الأطراف قبل المضي.','We request core documents and verify ownership and authority before proceeding.'],['اتفاقية الوساطة','Brokerage agreement','نوثّق الأدوار والعمولات كتابياً بما يتوافق مع الأنظمة العمانية والدولية.','Roles and commissions are documented in writing, in line with Omani and international rules.'],['التفاوض والإغلاق','Negotiation and closing','ندير التفاوض ونرافق الأطراف حتى إتمام الصفقة وتسليمها.','We manage negotiations and support both sides through to closing.']];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div><h3><span lang="ar">${s[0]}</span><span lang="en">${s[1]}</span></h3><p lang="ar">${s[2]}</p><p lang="en">${s[3]}</p></div>`).join('');
+
+const vals=[['النزاهة والشفافية','Integrity and transparency'],['الاحترافية','Professionalism'],['الثقة والمصداقية','Trust and credibility'],['الابتكار والتطوير','Innovation and development'],['الشراكة المستدامة','Sustainable partnership'],['الالتزام بالتميز','Commitment to excellence']];
+document.getElementById('vals').innerHTML=vals.map(v=>`<div><span lang="ar">${v[0]}</span><span lang="en">${v[1]}</span></div>`).join('');
+
+const tps=[['بيع عقار','Sell a property'],['شراء أو استئجار عقار','Buy or rent a property'],['بيع شركة أو مصنع','Sell a business or factory'],['فرصة استثمارية','Investment opportunity'],['استيراد أو تصدير','Import or export'],['تمثيل تجاري','Trade representation'],['أخرى','Other']];
+const tp=document.getElementById('tp');
+tp.innerHTML=tps.map((t,i)=>`<option value="${i}" data-ar="${t[0]}" data-en="${t[1]}">${t[0]}</option>`).join('');
+
+const root=document.documentElement,btn=document.getElementById('lang');
+function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';for(const o of tp.options)o.textContent=o.dataset[l];try{localStorage.setItem('safqat-lang',l)}catch(e){}}
+let saved='ar';try{saved=localStorage.getItem('safqat-lang')||'ar'}catch(e){}
+setLang(saved);
+btn.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+
+const f=document.getElementById('f'),note=document.getElementById('note'),$=id=>document.getElementById(id);
+const ar=()=>root.lang==='ar';
+function compose(){
+ const t=tp.options[tp.selectedIndex];
+ return ar()?`الاسم: ${$('nm').value}\nالهاتف: ${$('ph').value}\nنوع الطلب: ${t.dataset.ar}\nالتفاصيل: ${$('msg').value}`:`Name: ${$('nm').value}\nPhone: ${$('ph').value}\nEnquiry: ${t.dataset.en}\nDetails: ${$('msg').value}`;
+}
+function ok(){if(!$('nm').value.trim()||!$('msg').value.trim()){note.textContent=ar()?'يرجى كتابة الاسم والتفاصيل.':'Please add your name and details.';return false}return true}
+f.addEventListener('submit',e=>{e.preventDefault();if(!ok())return;
+ const a=document.createElement('a');a.href='https://wa.me/96894443939?text='+encodeURIComponent(compose());a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ note.textContent=ar()?'يُفتح واتساب برسالتك جاهزة. إن لم يُفتح، انسخ الرسالة وأرسلها إلى +968 9444 3939.':'WhatsApp opens with your message ready. If it doesn\u2019t, copy the message and send it to +968 9444 3939.';
+});
+$('cp').addEventListener('click',async()=>{if(!ok())return;try{await navigator.clipboard.writeText(compose());note.textContent=ar()?'نُسخت الرسالة. أرسلها إلى safqatinvestment@gmail.com أو عبر واتساب.':'Message copied. Send it to safqatinvestment@gmail.com or via WhatsApp.'}catch(e){note.textContent=ar()?'تعذّر النسخ، يرجى نسخ النص يدوياً.':'Copy failed, please copy the text manually.'}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
