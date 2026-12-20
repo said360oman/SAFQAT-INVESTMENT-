@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://said360oman.github.io/SAFQAT-INVESTMENT-/sitemap.xml
