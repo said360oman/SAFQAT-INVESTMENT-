@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- <url>
-  <loc>https://safqat.om/</loc>
-  <lastmod>2026-12-21</lastmod>
- </url>
+<url><loc>https://safqat.om/</loc></url>
+<url><loc>https://safqat.om/oman/</loc></url>
+<url><loc>https://safqat.om/news/</loc></url>
+<url><loc>https://safqat.om/ar/</loc></url>
+<url><loc>https://safqat.om/ar/oman/</loc></url>
+<url><loc>https://safqat.om/ar/news/</loc></url>
 </urlset>
