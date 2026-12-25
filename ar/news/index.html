@@ -112,6 +112,26 @@ html{scroll-padding-top:var(--header-height,110px)}
 #top{position:sticky;top:0;z-index:50}
 #top #dropdown{max-height:calc(100dvh - var(--header-height,110px) - 10px);overscroll-behavior:contain}
 @media(max-height:500px){#top{padding-block:3px;row-gap:0}#top .logo img{width:38px;height:38px}#top .links a{padding-block:5px}#top .row .cta{padding-block:6px}}
+</style><style>
+.press [hidden],.press .reports article:nth-child(n+11){display:none!important}
+.press .intro{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.press .intro p{margin-top:10px;max-width:60ch;font-size:16px}
+.press .switch{background:var(--g);color:var(--paper);font:600 16px/1.4 Arial,sans-serif;text-decoration:none;padding:14px 22px;border-radius:3px;display:inline-flex;align-items:center;gap:20px;min-height:48px}
+.press .switch:hover{background:#495337}
+.press .switch span{color:var(--sand);font-size:20px}
+.press .intro>div{flex:1 1 370px}
+.press .archive{margin-bottom:32px}
+.press .archive details{margin:0 0 12px;border:0}
+.press .archive summary{background:var(--g);color:var(--paper);display:flex;align-items:center;gap:15px;padding:16px 20px;font:24px/1.35 Georgia,serif;list-style:none;cursor:pointer}
+.press .archive summary:after{margin-inline-start:auto;color:var(--sand);content:'+'}
+.press .archive details[open] summary:after{content:'−'}
+.press .archive summary small{color:#ebd09e;font:15px Arial,sans-serif;border-inline-start:1px solid #857956;padding-inline-start:15px}
+.press .entry{display:grid;grid-template-columns:85px 1fr 160px 20px;align-items:center;gap:16px;border-bottom:1px solid #c7c4b5;text-decoration:none;padding:16px 20px;color:var(--g);font:21px/1.4 Georgia,serif}
+.press .entry:hover,.press .entry:focus-visible{background:#efeada}
+.press .entry time,.press .entry small{font:15px/1.5 Arial,sans-serif;color:#70562f;margin:0}
+[dir=rtl] .press .entry,[dir=rtl] .press .archive summary{font-family:Arial,sans-serif;line-height:1.6}
+@media(min-width:701px) and (max-width:1130px){.press .reports{grid-template-columns:repeat(2,minmax(0,1fr))}.feature.press article.report{grid-template-columns:1fr;gap:14px;align-content:start}.press .report img{aspect-ratio:2.3}}
+@media(max-width:700px){.press .entry{grid-template-columns:auto 1fr 18px;gap:5px 12px;padding:15px 5px;font-size:18px}.entry .title{grid-area:1/1/2/3}.entry .arrow{grid-area:1/3/3/4}.press .archive summary{font-size:20px;padding:14px 12px}.press .entry small,.press .entry time{font-size:13px}.press .intro{gap:14px}.press .switch{padding:11px 16px}}
 </style></head><body><div id="page"><header id="top"><a href="/ar/#page" class="logo"><img src="/safqat-s.png?v=gold-s" width="84" height="84" alt="صفقات للإستثمار – الرئيسية"><span class="names" aria-hidden="true"><span lang="ar" dir="rtl">صفقات للإستثمار</span><small lang="en" dir="ltr">SAFQAT INVESTMENT</small></span></a><nav class="links" aria-label="التنقل الرئيسي"><a href="/ar/">الرئيسية</a><a href="/ar/#services">خدماتنا</a><a href="/ar/#about">من نحن</a><a href="/ar/#how">كيف نعمل</a><a href="/ar/#contact">تواصل معنا</a><a href="/ar/oman/">عن عُمان</a><a href="/ar/news/" aria-current="page">أخبار الأعمال</a></nav><div class="row"><a class="language" href="/news/" hreflang="en">English</a><a class="cta" href="/ar/#contact">ناقش صفقتك</a><button id="menu" aria-label="القائمة" aria-controls="dropdown" aria-expanded="false">☰</button></div><nav id="dropdown" hidden aria-label="قائمة الصفحات"></nav></header><script>(()=>{
 const bar=document.getElementById("top");
 function measureHeader(){document.documentElement.style.setProperty("--header-height",bar.offsetHeight+"px")}
@@ -128,5 +148,125 @@ function markSection(){
 }
 markSection();
 window.addEventListener("hashchange",markSection);
-function toggle(open){panel.hidden=!open;btn.setAttribute("aria-expanded",String(open));btn.textContent=open?"×":"☰"}btn.addEventListener("click",()=>toggle(panel.hidden));document.addEventListener("click",e=>{if(!btn.contains(e.target)&&!panel.hidden)toggle(false)});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden){toggle(false);btn.focus()}});document.addEventListener("focusin",e=>{if(!panel.hidden&&!panel.contains(e.target)&&e.target!==btn)toggle(false)})})();</script><div class="feature press"><div class="tag">صفقات للإستثمار</div><div class="intro"><h1>أخبار الأعمال</h1><p>تقارير مختارة عن العقارات والاستثمار والتجارة في سلطنة عُمان، مع رابط للمصدر الأصلي لكل خبر.</p></div><div class="reports"><article class="report"><figure><a href="/park.webp" target="_blank"><img src="/park.webp" alt="الطرق والتشجير"></a><figcaption>الطرق والتشجير (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.som.com/projects/sultan-haitham-city/">وزارة الإسكان والتخطيط العمراني عبر SOM</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عُمان توقّع اتفاقيات تمويل بقيمة 82.5 مليون ريال</h2><p>تشمل الاتفاقيات الثلاث مستشفى الفلاح بجنوب الشرقية وطريق جبل شمس، وتمويل المؤسسات الصغيرة والمتوسطة عبر بنك التنمية.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217655">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/duqm.webp" target="_blank"><img src="/duqm.webp" alt="ميناء الدقم"></a><figcaption>ميناء الدقم (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.asyad.com/ports/duqm-port">مجموعة أسياد</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عقود المشاريع في عُمان تصل إلى 14.6 مليار دولار</h2><p>استحوذ قطاعا الصناعة والكهرباء على 56% من قيمة عقود المشاريع التي أُسندت في سلطنة عُمان منذ بداية 2026، وفق بيانات ميد بروجكتس.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201605/business/industry-and-power-drive-omans-146bn-project-awards">المصدر · عُمان أوبزرفر</a></div></article><article class="report"><figure><a href="/ocec.webp" target="_blank"><img src="/ocec.webp" alt="منظر جوي لمركز عُمان للمؤتمرات والمعارض"></a><figcaption>منظر جوي لمركز عُمان للمؤتمرات والمعارض (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://ocec.om/media/#virtual">OCEC</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>مقترح لإنشاء صندوق استثماري مشترك بين المحافظات</h2><p>أوصى منتدى شمال الشرقية للاستثمار بدراسة إنشاء صندوق مشترك بين محافظات سلطنة عُمان لتمويل المشاريع الاستراتيجية واستقطاب رؤوس الأموال.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217645">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/80.jpg" target="_blank"><img src="/80.jpg" alt="التجارة عبر البحر"></a><figcaption>التجارة عبر البحر (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://asyad.om/ports/port-suwaiq">مجموعة أسياد</a> · <a class="source" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Puerto%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2004.jpg">Diego Delso, delso.photo</a> · <a class="source" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · اقتصاص</figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>تداولات بورصة مسقط ترتفع إلى 56.3 مليون ريال</h2><p>ارتفعت قيمة التداول بنسبة 20.8% مقارنة بالجلسة السابقة، وأغلق مؤشر بورصة مسقط عند 7468.16 نقطة، مرتفعًا بنسبة 0.16%.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217659">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/theatre.webp" target="_blank"><img src="/theatre.webp" alt="داخل المسرح"></a><figcaption>داخل المسرح (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://ocec.om/">OCEC</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عُمان تطلق «وكيل التحوّل الذكي» لتنسيق العمل الحكومي</h2><p>أطلقت وزارة النقل والاتصالات وتقنية المعلومات أداة تعتمد على الذكاء الاصطناعي لتنسيق العمل بين المؤسسات الحكومية والبرنامج الوطني للتحوّل الرقمي.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201630/oman/smart-transformation-agent-to-support-omans-government-digital-transformation">المصدر · عُمان أوبزرفر</a></div></article><article class="report"><figure><a href="https://portofduqm.om/" target="_blank" rel="noopener"><img src="/industrial.webp" alt="الواجهة الصناعية في الدقم"></a><figcaption>الواجهة الصناعية في الدقم (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://portofduqm.om/"><bdi>Port of Duqm</bdi></a></figcaption></figure><div><time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time><h2>عُمان تقدّم حوافز تُقدّر بنحو 500 مليون دولار لمشروعات الهيدروجين الأخضر</h2><p>تشمل الحزمة تخفيض رسوم الأراضي وإعفاءات جمركية وحوافز ضريبية لدعم الاستثمار في مشروعات الهيدروجين الأخضر.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201468/business/oman-extends-500m-in-incentives-to-support-green-hydrogen-investments">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://commons.wikimedia.org/wiki/File:Costa%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2001.jpg" target="_blank" rel="noopener"><img src="/37.jpg" alt="من الساحل إلى الداخل"></a><figcaption>من الساحل إلى الداخل (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Costa%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2001.jpg"><bdi>Diego Delso, delso.photo</bdi></a> / <a class="source" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure><div><time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time><h2>ارتفاع إيرادات الفنادق في عُمان بنسبة 21% في الربع الثالث</h2><p>بلغت إيرادات الفنادق المصنّفة من ثلاث إلى خمس نجوم نحو 47 مليون ريال عُماني في الربع الثالث من عام 2026، بزيادة 21% عن الربع السابق. واقترب متوسط الإشغال من 47%.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201467/business/tourism/oman-hotel-revenue-reaches-ro-47-million-in-q3">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://www.som.com/projects/sultan-haitham-city/" target="_blank" rel="noopener"><img src="/city.webp" alt="مساكن قيد الإنشاء"></a><figcaption>مساكن قيد الإنشاء (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.som.com/projects/sultan-haitham-city/"><bdi>Ministry of Housing and Urban Planning via SOM</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>عُمان تسند مناقصات حكومية بقيمة 804 ملايين ريال عُماني</h2><p>أسندت سلطنة عُمان منذ بداية عام 2026 وحتى 20 ديسمبر 112 مناقصة حكومية بقيمة تقارب 804 ملايين ريال عُماني. وكانت 30 مناقصة أخرى بقيمة تقديرية تبلغ 298 مليون ريال في مرحلة الطرح أو التقييم.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201425/business/oman-awards-ro-804-million-in-government-tenders">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://madayn.om/al-rusayl-industrial-city/" target="_blank" rel="noopener"><img src="/rusayl.webp" alt="مدينة الرسيل الصناعية"></a><figcaption>مدينة الرسيل الصناعية (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://madayn.om/al-rusayl-industrial-city/"><bdi>Madayn</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>افتتاح أول مصنع للعدّادات الذكية في سلطنة عُمان</h2><p>يستهدف المصنع الجديد في مدينة الرسيل الصناعية توريد خمسة ملايين عدّاد ذكي إلى الأسواق العالمية خلال السنوات الخمس المقبلة.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201424/business/omans-first-smart-meter-factory-targets-global-markets">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://www.asyad.com/ports/sohar-port" target="_blank" rel="noopener"><img src="/sohar.webp" alt="ميناء صحار عند الغسق"></a><figcaption>ميناء صحار عند الغسق (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.asyad.com/ports/sohar-port"><bdi>Asyad Group</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>أسياد تضمّ ناقلة جديدة لتصدير الميثانول العُماني</h2><p>أضافت أسياد للنقل البحري إلى أسطولها ناقلة كيماويات بحمولة ساكنة تبلغ 49,100 طن لنقل الميثانول العُماني إلى الأسواق العالمية.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201419/business/new-asyad-tanker-to-carry-omani-methanol-to-world-markets">المصدر · Oman Observer</a></div></article></div><a class="source" target="_blank" rel="noopener" href="/ar/oman/">عن عُمان</a></div><footer><div class="signature"><img loading="lazy" src="/safqat-bilingual.webp?v=solid" width="146" height="146" alt="صفقات للإستثمار • SAFQAT INVESTMENT"><span>© 2026 صفقات للإستثمار • السجل التجاري 1689729</span></div><a href="#page">العودة إلى الأعلى</a></footer>
-</div></body></html>
+function toggle(open){panel.hidden=!open;btn.setAttribute("aria-expanded",String(open));btn.textContent=open?"×":"☰"}btn.addEventListener("click",()=>toggle(panel.hidden));document.addEventListener("click",e=>{if(!btn.contains(e.target)&&!panel.hidden)toggle(false)});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden){toggle(false);btn.focus()}});document.addEventListener("focusin",e=>{if(!panel.hidden&&!panel.contains(e.target)&&e.target!==btn)toggle(false)})})();</script><div class="feature press"><div class="tag">صفقات للإستثمار</div><div class="intro latest"><div><h1 tabindex="-1">أخبار الأعمال</h1><p>تقارير مختارة عن العقارات والاستثمار والتجارة في سلطنة عُمان، مع رابط للمصدر الأصلي لكل خبر.</p></div><a class="switch" href="#archive">الأخبار السابقة <span aria-hidden="true">←</span></a></div>
+<div class="intro previous" hidden><div><h1 tabindex="-1">الأخبار السابقة</h1><p>الأرشيف الشهري · الشهر الحالي والأشهر الـ12 السابقة</p></div><a class="switch" href="#latest"><span aria-hidden="true">→</span> العودة إلى آخر الأخبار</a></div>
+<div class="archive" hidden></div>
+<!-- Prepend each new report in date order. Keep older reports here or retain their date, title, publisher and URL in past-stories before removing. -->
+<div class="reports"><article class="report"><figure><a href="/park.webp" target="_blank"><img src="/park.webp" alt="الطرق والتشجير"></a><figcaption>الطرق والتشجير (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.som.com/projects/sultan-haitham-city/">وزارة الإسكان والتخطيط العمراني عبر SOM</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عُمان توقّع اتفاقيات تمويل بقيمة 82.5 مليون ريال</h2><p>تشمل الاتفاقيات الثلاث مستشفى الفلاح بجنوب الشرقية وطريق جبل شمس، وتمويل المؤسسات الصغيرة والمتوسطة عبر بنك التنمية.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217655">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/duqm.webp" target="_blank"><img src="/duqm.webp" alt="ميناء الدقم"></a><figcaption>ميناء الدقم (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.asyad.com/ports/duqm-port">مجموعة أسياد</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عقود المشاريع في عُمان تصل إلى 14.6 مليار دولار</h2><p>استحوذ قطاعا الصناعة والكهرباء على 56% من قيمة عقود المشاريع التي أُسندت في سلطنة عُمان منذ بداية 2026، وفق بيانات ميد بروجكتس.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201605/business/industry-and-power-drive-omans-146bn-project-awards">المصدر · عُمان أوبزرفر</a></div></article><article class="report"><figure><a href="/ocec.webp" target="_blank"><img src="/ocec.webp" alt="منظر جوي لمركز عُمان للمؤتمرات والمعارض"></a><figcaption>منظر جوي لمركز عُمان للمؤتمرات والمعارض (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://ocec.om/media/#virtual">OCEC</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>مقترح لإنشاء صندوق استثماري مشترك بين المحافظات</h2><p>أوصى منتدى شمال الشرقية للاستثمار بدراسة إنشاء صندوق مشترك بين محافظات سلطنة عُمان لتمويل المشاريع الاستراتيجية واستقطاب رؤوس الأموال.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217645">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/80.jpg" target="_blank"><img src="/80.jpg" alt="التجارة عبر البحر"></a><figcaption>التجارة عبر البحر (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://asyad.om/ports/port-suwaiq">مجموعة أسياد</a> · <a class="source" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Puerto%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2004.jpg">Diego Delso, delso.photo</a> · <a class="source" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · اقتصاص</figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>تداولات بورصة مسقط ترتفع إلى 56.3 مليون ريال</h2><p>ارتفعت قيمة التداول بنسبة 20.8% مقارنة بالجلسة السابقة، وأغلق مؤشر بورصة مسقط عند 7468.16 نقطة، مرتفعًا بنسبة 0.16%.</p><a class="source" target="_blank" rel="noopener" href="https://www.omandaily.om/article/1217659">المصدر · جريدة عُمان</a></div></article><article class="report"><figure><a href="/theatre.webp" target="_blank"><img src="/theatre.webp" alt="داخل المسرح"></a><figcaption>داخل المسرح (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://ocec.om/">OCEC</a></figcaption></figure><div><time datetime="2026-12-24">24 ديسمبر 2026</time><h2>عُمان تطلق «وكيل التحوّل الذكي» لتنسيق العمل الحكومي</h2><p>أطلقت وزارة النقل والاتصالات وتقنية المعلومات أداة تعتمد على الذكاء الاصطناعي لتنسيق العمل بين المؤسسات الحكومية والبرنامج الوطني للتحوّل الرقمي.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201630/oman/smart-transformation-agent-to-support-omans-government-digital-transformation">المصدر · عُمان أوبزرفر</a></div></article><article class="report"><figure><a href="https://portofduqm.om/" target="_blank" rel="noopener"><img src="/industrial.webp" alt="الواجهة الصناعية في الدقم"></a><figcaption>الواجهة الصناعية في الدقم (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://portofduqm.om/"><bdi>Port of Duqm</bdi></a></figcaption></figure><div><time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time><h2>عُمان تقدّم حوافز تُقدّر بنحو 500 مليون دولار لمشروعات الهيدروجين الأخضر</h2><p>تشمل الحزمة تخفيض رسوم الأراضي وإعفاءات جمركية وحوافز ضريبية لدعم الاستثمار في مشروعات الهيدروجين الأخضر.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201468/business/oman-extends-500m-in-incentives-to-support-green-hydrogen-investments">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://commons.wikimedia.org/wiki/File:Costa%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2001.jpg" target="_blank" rel="noopener"><img src="/37.jpg" alt="من الساحل إلى الداخل"></a><figcaption>من الساحل إلى الداخل (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Costa%20de%20Mutrah%2C%20Om%C3%A1n%2C%202024-08-14%2C%20DD%2001.jpg"><bdi>Diego Delso, delso.photo</bdi></a> / <a class="source" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure><div><time datetime="2026-12-21">٢١ ديسمبر ٢٠٢٦</time><h2>ارتفاع إيرادات الفنادق في عُمان بنسبة 21% في الربع الثالث</h2><p>بلغت إيرادات الفنادق المصنّفة من ثلاث إلى خمس نجوم نحو 47 مليون ريال عُماني في الربع الثالث من عام 2026، بزيادة 21% عن الربع السابق. واقترب متوسط الإشغال من 47%.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201467/business/tourism/oman-hotel-revenue-reaches-ro-47-million-in-q3">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://www.som.com/projects/sultan-haitham-city/" target="_blank" rel="noopener"><img src="/city.webp" alt="مساكن قيد الإنشاء"></a><figcaption>مساكن قيد الإنشاء (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.som.com/projects/sultan-haitham-city/"><bdi>Ministry of Housing and Urban Planning via SOM</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>عُمان تسند مناقصات حكومية بقيمة 804 ملايين ريال عُماني</h2><p>أسندت سلطنة عُمان منذ بداية عام 2026 وحتى 20 ديسمبر 112 مناقصة حكومية بقيمة تقارب 804 ملايين ريال عُماني. وكانت 30 مناقصة أخرى بقيمة تقديرية تبلغ 298 مليون ريال في مرحلة الطرح أو التقييم.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201425/business/oman-awards-ro-804-million-in-government-tenders">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://madayn.om/al-rusayl-industrial-city/" target="_blank" rel="noopener"><img src="/rusayl.webp" alt="مدينة الرسيل الصناعية"></a><figcaption>مدينة الرسيل الصناعية (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://madayn.om/al-rusayl-industrial-city/"><bdi>Madayn</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>افتتاح أول مصنع للعدّادات الذكية في سلطنة عُمان</h2><p>يستهدف المصنع الجديد في مدينة الرسيل الصناعية توريد خمسة ملايين عدّاد ذكي إلى الأسواق العالمية خلال السنوات الخمس المقبلة.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201424/business/omans-first-smart-meter-factory-targets-global-markets">المصدر · Oman Observer</a></div></article><article class="report"><figure><a href="https://www.asyad.com/ports/sohar-port" target="_blank" rel="noopener"><img src="/sohar.webp" alt="ميناء صحار عند الغسق"></a><figcaption>ميناء صحار عند الغسق (صورة توضيحية)<br><a class="source" target="_blank" rel="noopener" href="https://www.asyad.com/ports/sohar-port"><bdi>Asyad Group</bdi></a></figcaption></figure><div><time datetime="2026-12-20">٢٠ ديسمبر ٢٠٢٦</time><h2>أسياد تضمّ ناقلة جديدة لتصدير الميثانول العُماني</h2><p>أضافت أسياد للنقل البحري إلى أسطولها ناقلة كيماويات بحمولة ساكنة تبلغ 49,100 طن لنقل الميثانول العُماني إلى الأسواق العالمية.</p><a class="source" target="_blank" rel="noopener" href="https://www.omanobserver.om/article/1201419/business/new-asyad-tanker-to-carry-omani-methanol-to-world-markets">المصدر · Oman Observer</a></div></article></div><a class="source" target="_blank" rel="noopener" href="/ar/oman/">عن عُمان</a></div><footer><div class="signature"><img loading="lazy" src="/safqat-bilingual.webp?v=solid" width="146" height="146" alt="صفقات للإستثمار • SAFQAT INVESTMENT"><span>© 2026 صفقات للإستثمار • السجل التجاري 1689729</span></div><a href="#page">العودة إلى الأعلى</a></footer>
+</div><script id="past-stories" type="application/json">
+[
+ [
+  "2026-12-24",
+  "عُمان توقّع اتفاقيات تمويل بقيمة 82.5 مليون ريال",
+  "جريدة عُمان",
+  "https://www.omandaily.om/article/1217655"
+ ],
+ [
+  "2026-12-24",
+  "عقود المشاريع في عُمان تصل إلى 14.6 مليار دولار",
+  "عُمان أوبزرفر",
+  "https://www.omanobserver.om/article/1201605/business/industry-and-power-drive-omans-146bn-project-awards"
+ ],
+ [
+  "2026-12-24",
+  "مقترح لإنشاء صندوق استثماري مشترك بين المحافظات",
+  "جريدة عُمان",
+  "https://www.omandaily.om/article/1217645"
+ ],
+ [
+  "2026-12-24",
+  "تداولات بورصة مسقط ترتفع إلى 56.3 مليون ريال",
+  "جريدة عُمان",
+  "https://www.omandaily.om/article/1217659"
+ ],
+ [
+  "2026-12-24",
+  "عُمان تطلق «وكيل التحوّل الذكي» لتنسيق العمل الحكومي",
+  "عُمان أوبزرفر",
+  "https://www.omanobserver.om/article/1201630/oman/smart-transformation-agent-to-support-omans-government-digital-transformation"
+ ],
+ [
+  "2026-12-21",
+  "عُمان تقدّم حوافز تُقدّر بنحو 500 مليون دولار لمشروعات الهيدروجين الأخضر",
+  "Oman Observer",
+  "https://www.omanobserver.om/article/1201468/business/oman-extends-500m-in-incentives-to-support-green-hydrogen-investments"
+ ],
+ [
+  "2026-12-21",
+  "ارتفاع إيرادات الفنادق في عُمان بنسبة 21% في الربع الثالث",
+  "Oman Observer",
+  "https://www.omanobserver.om/article/1201467/business/tourism/oman-hotel-revenue-reaches-ro-47-million-in-q3"
+ ],
+ [
+  "2026-12-20",
+  "عُمان تسند مناقصات حكومية بقيمة 804 ملايين ريال عُماني",
+  "Oman Observer",
+  "https://www.omanobserver.om/article/1201425/business/oman-awards-ro-804-million-in-government-tenders"
+ ],
+ [
+  "2026-12-20",
+  "افتتاح أول مصنع للعدّادات الذكية في سلطنة عُمان",
+  "Oman Observer",
+  "https://www.omanobserver.om/article/1201424/business/omans-first-smart-meter-factory-targets-global-markets"
+ ],
+ [
+  "2026-12-20",
+  "أسياد تضمّ ناقلة جديدة لتصدير الميثانول العُماني",
+  "Oman Observer",
+  "https://www.omanobserver.om/article/1201419/business/new-asyad-tanker-to-carry-omani-methanol-to-world-markets"
+ ]
+]
+</script><script>
+(()=>{
+const press=document.querySelector('.press'),reports=press.querySelector('.reports'),archive=press.querySelector('.archive');
+const ar=document.documentElement.lang==='ar',t=(en,arabic)=>ar?arabic:en;
+const lang=document.querySelector('#top .language'),other=lang.pathname,base=document.title;
+const dates=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Muscat',year:'numeric',month:'2-digit',day:'2-digit'});
+const months=new Intl.DateTimeFormat(t('en-GB','ar-OM-u-nu-latn'),{month:'long',year:'numeric',timeZone:'UTC'});
+const short=new Intl.DateTimeFormat(t('en-GB','ar-OM-u-nu-latn'),{month:'short',day:'numeric',timeZone:'UTC'});
+const stories=new Map();
+for(const item of reports.querySelectorAll('article.report')){
+ const link=item.querySelector('div>a.source'),date=item.querySelector('time').dateTime;
+ if(!stories.has(link.href))stories.set(link.href,[date,item.querySelector('h2').textContent,link.textContent.split('·').pop().trim(),link.href]);
+}
+for(const row of JSON.parse(document.getElementById('past-stories').textContent))if(!stories.has(row[3]))stories.set(row[3],row);
+function add(el,tag,text,cls){
+ const child=document.createElement(tag);
+ if(cls)child.className=cls;
+ child.textContent=text;el.append(child);return child;
+}
+function group(){
+ const [day,month,year]=dates.format(new Date()).split('/');
+ const cutoff=new Date(Date.UTC(+year-1,+month-1,1)).toISOString().slice(0,10);
+ const today=[year,month,day].join('-'),groups=new Map();
+ for(const row of [...stories.values()].sort((a,b)=>b[0].localeCompare(a[0]))){
+  if(row[0]<cutoff||row[0]>today)continue;
+  const key=row[0].slice(0,7);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(row);
+ }
+ archive.replaceChildren();
+ if(!groups.size)add(archive,'p',t('No archived stories in this period.','لا توجد أخبار مؤرشفة في هذه الفترة.'));
+ for(const [key,rows] of groups){
+  const box=add(archive,'details',''),summary=add(box,'summary',months.format(new Date(key+'-01')));
+  add(summary,'small',t(rows.length+(rows.length===1?' story':' stories'),'عدد الأخبار '+rows.length));
+  for(const [date,title,publisher,url] of rows){
+   const a=add(box,'a','','entry');a.href=url;a.target='_blank';a.rel='noopener';
+   add(a,'time',short.format(new Date(date))).dateTime=date;
+   add(a,'span',title,'title');add(a,'small',ar?publisher.replace('Oman Observer','عُمان أوبزرفر'):publisher);
+   add(a,'span',t('↗','↖'),'arrow').setAttribute('aria-hidden','true');
+  }
+ }
+}
+function route(){
+ const past=location.hash==='#archive';
+ if(past)group();
+ archive.hidden=!past;reports.hidden=past;
+ press.querySelector('.latest').hidden=past;press.querySelector('.previous').hidden=!past;
+ lang.href=other+(past?'#archive':'');
+ document.title=past?t('Previous news | Safqat Investment','الأخبار السابقة | صفقات للإستثمار'):base;
+}
+window.addEventListener('hashchange',()=>{route();window.scrollTo({top:0,behavior:'instant'});press.querySelector('.intro:not([hidden]) h1').focus({preventScroll:true})});
+route();
+})();
+</script></body></html>
