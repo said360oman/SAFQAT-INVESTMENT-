@@ -123,6 +123,35 @@ function toggle(open){panel.hidden=!open;btn.setAttribute("aria-expanded",String
 <p>Safqat (<bdi lang="ar">صفقات</bdi>) means “deals” in Arabic. It is the plural of <i lang="ar">صفقة</i> (safqa), a deal or agreement. We chose the name because a single deal can lead to a lasting partnership. A first order, for example, can give a manufacturer a foothold in a new market and a distributor a reliable supplier.</p>
 <h3>Our experience</h3><p>Our management has founded and run real estate brokerage firms and led sales and marketing teams in technology, oil and telecommunications.</p><h3>Our markets</h3><p>Our trade and representation work covers the GCC, Tanzania and neighbouring East African markets, China, India and Türkiye.</p></div></section>
 <section id="how"><div><div class="tag">How we work</div><h2>The brokerage process</h2></div><div><details open><summary><span>01</span>Confidentiality</summary><p>We agree on what may be shared and arrange a non-disclosure agreement when needed.</p></details><details ><summary><span>02</span>Verification</summary><p>We review the supporting documents and verify ownership and authority to act.</p></details><details ><summary><span>03</span>Written terms</summary><p>We record the scope of work, responsibilities and commission in writing.</p></details><details ><summary><span>04</span>Negotiation and handover</summary><p>We coordinate negotiations and follow up with both parties through completion and handover.</p></details></div></section>
-<section id="contact"><div><div class="tag">Get in touch</div><h2>Discuss a deal</h2><p>Muscat, Oman<br><a dir="ltr" href="mailto:Info@safqat.om">Info@safqat.om</a></p></div><noscript><style>form{display:none}</style></noscript><form><label>Name<input required name="person" autocomplete=name></label><label>Service<select name="service"><option>Real estate brokerage</option><option>Commercial brokerage</option><option>Import and export</option><option>Commercial representation</option><option>E-commerce</option></select></label><label>Brief description<textarea required rows="3" name="message"></textarea></label><p>Leave out confidential details. Review your draft in WhatsApp or your email app before sending.</p><div class="actions"><button class="cta">Open WhatsApp</button><button class="outline" value="mail">Draft email</button></div></form></section>
+<section id="contact"><div><div class="tag">Get in touch</div><h2>Discuss a deal</h2><p>Muscat, Oman<br><a dir="ltr" href="mailto:Info@safqat.om">Info@safqat.om</a></p></div><noscript><style>form{display:none}</style></noscript><form method="post"><label>Full name<input name="person" autocomplete="name" required maxlength="120"></label>
+<label>Email for replies (required for email enquiries)<input type="email" name="email" autocomplete="email" dir="ltr" maxlength="254"></label>
+<label>Mobile number (optional)<input type="tel" name="phone" autocomplete="tel" dir="ltr" maxlength="30"></label>
+<label>Company (optional)<input name="company" autocomplete="organization" maxlength="150"></label>
+<label>Service<select name="service"><option>Real estate brokerage</option><option>Commercial brokerage</option><option>Import and export</option><option>Commercial representation</option><option>E-commerce</option></select></label><label>Enquiry details<textarea name="message" rows="3" required maxlength="2000"></textarea></label>
+<p>Send enquiry submits your details to Safqat via Formspree. WhatsApp opens a draft with your name, service and message only. Please omit confidential information.</p>
+<div class="actions"><button class="cta">Send enquiry</button><button class="outline" value="wa">Open WhatsApp</button></div><p role="status" aria-live="polite"></p></form></section>
 <footer><div class="signature"><img loading="lazy" src="/safqat-bilingual.webp?v=solid" width="146" height="146" alt="صفقات للإستثمار • SAFQAT INVESTMENT"><span><a href="/credits/" aria-label="Photo credits" title="Photo credits" style="text-decoration:none">©</a> 2026 Safqat Investment</span></div><a href="#page">Back to top</a></footer>
-<script>document.querySelector('form').onsubmit=e=>{e.preventDefault();let msg=encodeURIComponent([...new FormData(e.target).values()].join('\n'));window.open(e.submitter?.value==='mail'?'mailto:Info@safqat.om?subject=Safqat&body='+msg:'https://wa.me/96894443939?text='+msg,'_blank','noopener')}</script></div></body></html>
+<script>const form=document.querySelector('form'),statusBox=form.querySelector('[role=status]'),ar=document.documentElement.lang==='ar';
+const endpoint=''; // Set verified Safqat Formspree URL before deployment.
+const say=(en,arabic)=>statusBox.textContent=ar?arabic:en;
+form.onsubmit=async e=>{
+ e.preventDefault();
+ const data=new FormData(form);
+ if(e.submitter?.value==='wa'){
+ const msg=['person','service','message'].map(k=>data.get(k)).join('\n');
+ window.open('https://wa.me/96894443939?text='+encodeURIComponent(msg),'_blank','noopener');return;
+ }
+ if(!form.elements.email.reportValidity()||!data.get('email')){form.elements.email.focus();say('Enter your email address.','أدخل بريدك الإلكتروني.');return}
+ const btn=form.querySelector('.cta');
+ if(btn.disabled)return;
+ if(!endpoint){say('Please contact info@safqat.om.','يرجى التواصل عبر info@safqat.om');return}
+ btn.disabled=true;
+ say('Sending…','جارٍ الإرسال…');
+ try{
+ const response=await fetch(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
+ if(!response.ok)throw Error();
+ form.reset();
+ say('Thank you for contacting Safqat Investment. We received your enquiry and will be in touch shortly.','شكرًا لتواصلكم مع صفقات للإستثمار. استلمنا طلبكم وسنتواصل معكم قريبًا.');
+ }catch{say('Submission could not be confirmed. Please email info@safqat.om or use WhatsApp.','تعذّر تأكيد استلام الطلب. يرجى التواصل عبر info@safqat.om أو واتساب.')}
+ finally{btn.disabled=false}
+};</script></div></body></html>

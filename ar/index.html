@@ -123,6 +123,35 @@ function toggle(open){panel.hidden=!open;btn.setAttribute("aria-expanded",String
 <p>«صفقات» جمع «صفقة»، وهي اتفاق بين طرفين أو أكثر. اخترنا هذا الاسم لأن صفقة واحدة قد تكون بداية شراكة طويلة الأمد. فقد تفتح أول طلبية لمُصنّع باباً إلى سوق جديدة، ويجد فيها الموزّع مورّداً يعتمد عليه.</p>
 <h3>خبرتنا</h3><p>أسّست إدارة صفقات شركات للوساطة العقارية وتولّت إدارتها، وقادت فرق المبيعات والتسويق في قطاعات التقنية والنفط والاتصالات.</p><h3>أسواقنا</h3><p>تشمل أسواقنا في التجارة والتمثيل التجاري دول مجلس التعاون الخليجي وتنزانيا والأسواق المجاورة في شرق أفريقيا والصين والهند وتركيا.</p></div></section>
 <section id="how"><div><div class="tag">كيف نعمل</div><h2>خطوات الوساطة</h2></div><div><details open><summary><span>01</span>السرية</summary><p>نتفق على ما يمكن مشاركته ونرتّب توقيع اتفاقية عدم إفصاح عند الحاجة.</p></details><details ><summary><span>02</span>التحقق</summary><p>نراجع المستندات ونتحقق من الملكية وصلاحيات الأطراف.</p></details><details ><summary><span>03</span>اتفاقية الوساطة</summary><p>نوثّق نطاق العمل والمسؤوليات والعمولة كتابةً.</p></details><details ><summary><span>04</span>التفاوض والتسليم</summary><p>ننسّق المفاوضات ونتابع مع الطرفين حتى إتمام الصفقة والتسليم.</p></details></div></section>
-<section id="contact"><div><div class="tag">تواصل معنا</div><h2>ناقش صفقتك معنا</h2><p>مسقط، سلطنة عُمان<br><a dir="ltr" href="mailto:Info@safqat.om">Info@safqat.om</a></p></div><noscript><style>form{display:none}</style></noscript><form><label>الاسم<input required name="person" autocomplete=name></label><label>الخدمة<select name="service"><option>الوساطة العقارية</option><option>الوساطة التجارية</option><option>الاستيراد والتصدير</option><option>التمثيل التجاري</option><option>التجارة الإلكترونية</option></select></label><label>نبذة عن الطلب<textarea required rows="3" name="message"></textarea></label><p>تجنّب ذكر المعلومات السرية. راجع مسوّدة رسالتك في واتساب أو تطبيق البريد قبل إرسالها.</p><div class="actions"><button class="cta">فتح واتساب</button><button class="outline" value="mail">إعداد بريد إلكتروني</button></div></form></section>
+<section id="contact"><div><div class="tag">تواصل معنا</div><h2>ناقش صفقتك معنا</h2><p>مسقط، سلطنة عُمان<br><a dir="ltr" href="mailto:Info@safqat.om">Info@safqat.om</a></p></div><noscript><style>form{display:none}</style></noscript><form method="post"><label>الاسم الكامل<input name="person" autocomplete="name" required maxlength="120"></label>
+<label>البريد الإلكتروني للرد (مطلوب للإرسال عبر الموقع)<input type="email" name="email" autocomplete="email" dir="ltr" maxlength="254"></label>
+<label>رقم الهاتف (اختياري)<input type="tel" name="phone" autocomplete="tel" dir="ltr" maxlength="30"></label>
+<label>اسم الشركة (اختياري)<input name="company" autocomplete="organization" maxlength="150"></label>
+<label>الخدمة<select name="service"><option>الوساطة العقارية</option><option>الوساطة التجارية</option><option>الاستيراد والتصدير</option><option>التمثيل التجاري</option><option>التجارة الإلكترونية</option></select></label><label>تفاصيل الطلب<textarea name="message" rows="3" required maxlength="2000"></textarea></label>
+<p>يُرسل النموذج بياناتك إلى صفقات عبر Formspree. يفتح واتساب مسودة تتضمن اسمك والخدمة ورسالتك فقط. تجنّب ذكر المعلومات السرية.</p>
+<div class="actions"><button class="cta">إرسال الطلب</button><button class="outline" value="wa">فتح واتساب</button></div><p role="status" aria-live="polite"></p></form></section>
 <footer><div class="signature"><img loading="lazy" src="/safqat-bilingual.webp?v=solid" width="146" height="146" alt="صفقات للإستثمار • SAFQAT INVESTMENT"><span><a href="/credits/" aria-label="حقوق الصور" title="حقوق الصور" style="text-decoration:none">©</a> 2026 صفقات للإستثمار</span></div><a href="#page">العودة إلى الأعلى</a></footer>
-<script>document.querySelector('form').onsubmit=e=>{e.preventDefault();let msg=encodeURIComponent([...new FormData(e.target).values()].join('\n'));window.open(e.submitter?.value==='mail'?'mailto:Info@safqat.om?subject=Safqat&body='+msg:'https://wa.me/96894443939?text='+msg,'_blank','noopener')}</script></div></body></html>
+<script>const form=document.querySelector('form'),statusBox=form.querySelector('[role=status]'),ar=document.documentElement.lang==='ar';
+const endpoint=''; // Set verified Safqat Formspree URL before deployment.
+const say=(en,arabic)=>statusBox.textContent=ar?arabic:en;
+form.onsubmit=async e=>{
+ e.preventDefault();
+ const data=new FormData(form);
+ if(e.submitter?.value==='wa'){
+ const msg=['person','service','message'].map(k=>data.get(k)).join('\n');
+ window.open('https://wa.me/96894443939?text='+encodeURIComponent(msg),'_blank','noopener');return;
+ }
+ if(!form.elements.email.reportValidity()||!data.get('email')){form.elements.email.focus();say('Enter your email address.','أدخل بريدك الإلكتروني.');return}
+ const btn=form.querySelector('.cta');
+ if(btn.disabled)return;
+ if(!endpoint){say('Please contact info@safqat.om.','يرجى التواصل عبر info@safqat.om');return}
+ btn.disabled=true;
+ say('Sending…','جارٍ الإرسال…');
+ try{
+ const response=await fetch(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
+ if(!response.ok)throw Error();
+ form.reset();
+ say('Thank you for contacting Safqat Investment. We received your enquiry and will be in touch shortly.','شكرًا لتواصلكم مع صفقات للإستثمار. استلمنا طلبكم وسنتواصل معكم قريبًا.');
+ }catch{say('Submission could not be confirmed. Please email info@safqat.om or use WhatsApp.','تعذّر تأكيد استلام الطلب. يرجى التواصل عبر info@safqat.om أو واتساب.')}
+ finally{btn.disabled=false}
+};</script></div></body></html>
